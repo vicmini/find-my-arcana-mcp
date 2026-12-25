@@ -5,7 +5,7 @@
   "type": "module",
   "main": "./src/server.mjs",
   "bin": {
-    "find-my-arcana-mcp": "./bin/cli.mjs"
+    "find-my-arcana-mcp": "bin/cli.mjs"
   },
   "files": [
     "bin/",
@@ -33,7 +33,7 @@
   "homepage": "https://findmyarcana.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vicmini/find-my-arcana-mcp.git"
+    "url": "git+https://github.com/vicmini/find-my-arcana-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/vicmini/find-my-arcana-mcp/issues"
