@@ -290,7 +290,7 @@ export function callTool(name, args = {}) {
         `- **Money line (C3-P-N)**: ${fmtTriple(chart.moneyLine)}`,
         `- **Karmic tail (D3-D2-D)**: ${fmtTriple(chart.karmicTail)}`,
         `- **All 32 numbers**: \`${JSON.stringify(chart.numbers)}\``,
-        `- **Interactive star diagram & full reading**: [Free Destiny Matrix Chart](${url})`,
+        `- **Interactive star diagram & full reading**: [Arcana Chart Calculator](${url})`,
       ];
       return ok(lines.join('\n'));
     }

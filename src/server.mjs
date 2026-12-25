@@ -3,7 +3,7 @@ import { TOOLS, callTool } from './tools.mjs';
 
 export const SERVER_INFO = {
   name: 'find-my-arcana-mcp',
-  version: '1.0.0',
+  version: '1.0.1',
 };
 
 const SUPPORTED_PROTOCOL_VERSION = '2024-11-05';

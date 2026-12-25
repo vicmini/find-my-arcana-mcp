@@ -1,6 +1,6 @@
 {
   "name": "find-my-arcana-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official MCP server for Find My Arcana — deterministic Major Arcana tarot birth card, yearly arcana, compatibility, karmic tail, and 32-number destiny matrix chart calculator.",
   "type": "module",
   "main": "./src/server.mjs",
