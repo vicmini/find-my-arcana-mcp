@@ -1,0 +1,46 @@
+{
+  "name": "find-my-arcana-mcp",
+  "version": "1.0.0",
+  "description": "Official MCP server for Find My Arcana — deterministic Major Arcana tarot birth card, yearly arcana, compatibility, karmic tail, and 32-number destiny matrix chart calculator.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "find-my-arcana-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/cli.mjs",
+    "test": "node ./tests/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "arcana-calculator",
+    "tarot-birth-card",
+    "major-arcana",
+    "yearly-arcana",
+    "arcana-compatibility",
+    "karmic-tail",
+    "destiny-matrix",
+    "tarot"
+  ],
+  "homepage": "https://findmyarcana.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vicmini/find-my-arcana-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vicmini/find-my-arcana-mcp/issues"
+  },
+  "author": "Find My Arcana <contact@findmyarcana.com> (https://findmyarcana.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
