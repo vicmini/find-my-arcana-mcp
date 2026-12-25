@@ -68,6 +68,7 @@ npm start
 
 ## Related
 
+- **Glama MCP Directory**: Browse tools, quality score, and test online with MCP Inspector on [Glama](https://glama.ai/mcp/servers/vicmini/find-my-arcana-mcp).
 - **Full readings & interactive charts**: Visit [Find My Arcana](https://findmyarcana.com) for full 5-part card readings, interactive star diagrams, and 12-month breakdowns.
 - **Agent Skill**: Looking for a lightweight `SKILL.md` workflow without running an MCP server? See [find-my-arcana-skill](https://github.com/vicmini/find-my-arcana-skill).
 
